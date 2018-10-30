@@ -7,7 +7,7 @@ List of components used in the project:
 - **Buttons**.      x5
 - **Protoboards**.  x2 (optional)
 - **Servomotor**.   x1
-- **Jumpers**.      x
+- **Jumpers**.      x17
 
 
 Optional, for final product:
