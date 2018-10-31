@@ -12,7 +12,7 @@ Put the LEDs above the buttons. Plug the LEDs in with the switches so the Cathod
 
 **Step 3**
 
-Add 330 Ohm resistor (depends on the LEDs you are using on your project) and put it inline with the Anode to the top section of the breadboard. Now we can connect a wire from the resistor to the Arduino.
+Add 330 Ohm resistor (depends on the LEDs used on the project) and put it inline with the Anode to the top section of the breadboard. Now connect a wire from the resistor to the Arduino.
 
 
 
