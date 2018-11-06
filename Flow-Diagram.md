@@ -1,1 +1,0 @@
-Here its a photo of the Flow Diagram of the project we made, so it can be easily understandable how the code works.
